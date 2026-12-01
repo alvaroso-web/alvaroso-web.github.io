@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav>
+        <div class="div-menu">
+            <a href="#pokemon">Information</a>
+            <a href="#popularity">Popularity</a>
+            <a href="#pokedex">Our project</a>
+            <a href="#search">Search any pokémon</a>
+            <a href="#credits">Credits</a>
+        </div>
+
+        <div class="div-menu">
+            <a href="contact.html">Contact</a>
+            <a href="https://www.pokemon.com/es" id="pkm-logo" target="_blank"><img src="img/pokemon_logo.png"
+                alt="Pokémon logo" height="50px"></a>
+        </div>
+        
+    </nav>
+    <main>
+        <h1 >Pokémon info page</h1>
+        <section id="pokemon" class="text-img-section">
+            <div  class="text-container">
+                <h2>What is pokémon</h2>
+                <p>Pokémon is a Japanese media franchise consisting of video games, animated series and films, a trading
+                    card game, and other related media. The franchise takes place in a shared universe in which humans
+                    co-exist with the eponymous creatures, a large variety of species endowed with special powers. The
+                    franchise's primary target audience is children aged 5 to 12, but it is known to attract people of
+                    all
+                    ages. Pokémon is estimated to be the world's highest-grossing media franchise, with the video games
+                    in
+                    particular being among the best-selling.
+                </p>
+                <p>
+                    The franchise originated as a pair of role-playing games developed by Game Freak, from an original
+                    concept by its founder, Satoshi Tajiri. Released on the Game Boy on 27 February 1996, the games
+                    became
+                    sleeper hits and were followed by manga series, a trading card game, and anime series and films.
+                    From
+                    1998 to 2000, Pokémon was exported to the rest of the world, creating an unprecedented global
+                    phenomenon
+                    dubbed "Pokémania". By 2002, the craze had ended, after which Pokémon became a fixture in popular
+                    culture, with new products releasing to this day. In 2016, the franchise spawned a second craze with
+                    the
+                    release of the AR game Pokémon Go, developed by Niantic.
+                </p>
+                <p>
+                    The franchise is managed by the Pokémon Company (TPC), which was established in 2000[d] by the joint
+                    owners of the franchise: original video game series publisher Nintendo, Trading Card Game developer
+                    Creatures, and Game Freak. The three companies also own the anime series alongside TV Tokyo, ShoPro,
+                    and
+                    JR Kikaku, and Pikachu Project, a joint venture between The Pokémon Company, TV Tokyo, and ShoPro,
+                    owns
+                    the anime films. Since 2009, The Pokémon Company International (TPCi), a subsidiary of TPC, has
+                    managed
+                    the franchise in all regions outside Asia.
+                </p>
+                <h3>Name</h3>
+                <p>The original full name of the franchise is Pocket Monsters, which has been commonly abbreviated to
+                    Pokemon since its launch. When the franchise was released internationally, the short form of the
+                    title
+                    was used, with an acute accent (´) over the e to aid in pronunciation.
+                </p>
+                <p>
+                    Pokémon refers to both the franchise itself and the eponymous creatures. As a noun, it is identical
+                    in
+                    both the singular and plural, as is every individual species name. Thus, it is grammatically correct
+                    to
+                    say "one Pokémon" and "many Pokémon", as well as "one Pikachu" and "many Pikachu".
+                </p>
+            </div>
+            <div class="img-container">
+                <img src="img/pokemon_landscape.png" alt="Landscape of a pokeball">
+            </div>
+        </section>
+        <section id="popularity" class="text-img-section">
+            <div class="text-container">
+                <h2>Why is pokémon so popular</h2>
+                <p>Pokémon is popular because it combines a simple, addictive core loop of catching and battling
+                    monsters
+                    with deep strategic gameplay, multi-generational nostalgia, and a massive global media presence.
+                </p>
+                <h3>Key Reasons for Its Popularity</h3>
+                <p>
+                <ul>
+                    <li><strong>Simple Yet Deep Gameplay</strong>: The core loop—catch, train, and battle Pokémon—is
+                        easy for young children to pick up, while complex stats, type matchups, and competitive
+                        team-building offer deep strategy for adults.</li>
+                    <li><strong>The Desire to Collect</strong>: Inspired by creator Satoshi Tajiri’s childhood
+                        bug-collecting hobby, the games and the Pokémon Trading Card Game tap into a natural human urge
+                        to hoard and collect unique creatures.</li>
+                    <li><strong>Personal Attachment</strong>: Players form deep emotional bonds with their starter
+                        Pokémon and custom teams, making the journey feel personal and memorable.</li>
+                    <li><strong>Multi-Generational Nostalgia</strong>: Adults who grew up with the original 1990s games
+                        and Pokémon anime series now share the franchise with their own children, bridging generations.
+                    </li>
+                    <li><strong>Massive Transmedia Expansion</strong>: The brand reaches far beyond video games into a
+                        long-running anime, blockbuster movies like Pokémon Detective Pikachu, mobile hits like Pokémon
+                        GO,
+                        and widespread merchandise.</li>
+                    <li><strong>Social and Community Connection</strong>: Trading, battling friends, and participating
+                        in
+                        global or local card and video game tournaments create a strong sense of community.</li>
+                </ul>
+                </p>
+            </div>
+            <div class="img-container">
+                <img src="img/pokedex.jpg" alt="Image of most of the existing pokémon" width="500px">
+            </div>
+        </section>
+        <section class="text-img-section" id="pokedex">
+            <div class="text-container">
+            <h1>Our project</h1>
+            <p>Our project consists of a glosary where you can search info about any pokémon that you want.</p>
+            <h2>Search any pokémon!</h2>
+            <p>
+                <label>By name:</label>
+                <input id="input-name" type="text">
+            </p>
+            <p>
+                <label>By pokédex number:</label>
+                <input id="input-number" type="number" max="898">
+                <button id="btn-search">Search</button>
+            </p>
+            <ol>
+                <li id="pkmnName">Name:</li>
+                <li id="pkmnNum">Pokédex Number:</li>
+                <li id="pkmnType">Type:</li>
+                <li id="pkmnStats">Base stats:</li>
+                <li id="pkmnSpecies">Species:</li>
+                <li id="pkmnDescription">Description:</li>
+                <li id="pkmnEvo">Next evolution:</li>
+                <li id="pkmnAbility">Ability:</li>
+            </ol>
+            </div>
+            <div class="img-container">
+                <img id="pkmnImg" src="img/placeholder.png" alt="Placeholder image">
+            </div>
+        </section>
+    </main>
+    <footer id="credits">
+        <h2>Credits</h2>
+        <ul>
+            <li><a href="https://es.wikipedia.org/wiki/Pok%C3%A9mon" target="_blank">Wikipedia</a></li>
+            <li><a href="https://www.reddit.com/r/retrogaming/comments/15oo64v/why_is_pokemon_so_popular/"
+                    target="_blank">Reddit discussion</a></li>
+            <li><a href="https://github.com/Purukitto/pokemon-data.json/blob/master/pokedex.json" target="_blank">Info
+                    about pokémon</a></li>
+        </ul>
+        <p>
+            Página creada por Álvaro Solana Díaz
+        </p>
+    </footer>
+
+    <script src="pokedex.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
