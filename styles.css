@@ -5,8 +5,8 @@
 }
 
 a {
-    text-decoration: none;
     align-content: center;
+    color: black;
 }
 
 nav {
@@ -28,8 +28,8 @@ nav {
 
 
 nav div a {
+    text-decoration: none;
     font-size: 20px;
-    color: darkslategray;
     transition: 0.5s;
     padding: 15px;
 }
@@ -70,7 +70,7 @@ section {
 
 footer {
     background-color: #66baff;
-    color: darkslategray;
+    color: black;
     padding: 30px;
 }
 
